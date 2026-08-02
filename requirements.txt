@@ -1,0 +1,13 @@
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.3.0
+scipy==1.14.1
+tqdm==4.66.5
+matplotlib==3.9.3
+seaborn==0.13.2
+networkx==3.4.2
+pillow==11.0.0
+torch==2.5.1
+peft==0.14.0
+transformers==4.48.0
+esm==3.2.1

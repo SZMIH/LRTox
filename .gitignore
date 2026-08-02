@@ -1,0 +1,74 @@
+# macOS / editor files
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
+*.iml
+
+# Local agent / experiment notes
+AGENTS.md
+CLAUDE.md
+CODEX.md
+
+# Private writing and local working materials
+论文/
+绘图/
+专利/
+.figure_staging/
+.local_archive/
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.enl
+*.enlx
+*.ris
+~$*
+*.bkp
+
+# Python caches / environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Logs and generated outputs
+logs/
+result/
+artifacts/
+outputs/
+wandb/
+runs/
+*.log
+
+# Model outputs, checkpoints, and downloaded weights
+data/models/
+data/weights/
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+
+# Large local reference files
+thesis.pdf
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+tmp/
+temp/
+*.tmp
